@@ -5,6 +5,6 @@ build/
 dist/
 wheels/
 *.egg-info
-/textos
+assets/
 # Virtual environments
 .venv
