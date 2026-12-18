@@ -1,0 +1,9 @@
+[project]
+name = "mynotes"
+version = "0.1.0"
+description = "Editor de notas para o formato txt."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ttkbootstrap>=2.1.1",
+]
