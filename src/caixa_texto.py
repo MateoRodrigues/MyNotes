@@ -8,7 +8,7 @@ class CaixaTexto(tk.Text):
             master,
             wrap="word",
             font=("courier", 14),
-            bg="#FFFFFF",  # Cor de fundo branca
+            bg="#fbf3e1",  # Cor de fundo branca
             fg="black",  # Texto preto
             insertbackground="white",  # Cursor branco
             selectbackground="#EDAB26",  # Seleção amarelo
