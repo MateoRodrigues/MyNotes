@@ -5,7 +5,10 @@ build/
 dist/
 wheels/
 *.egg-info
+*.spec
+# Parents
 assets/
 text/
 # Virtual environments
 .venv
+
